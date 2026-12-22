@@ -1,0 +1,6 @@
+{
+  "name": "LumaGrade",
+  "description": "Live camera and studio color grading app with CapCut-style Filters, Adjust sliders, 8-channel HSL, Color Wheels, RGB Curves, Scopes, Before/After wipe, and custom presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
